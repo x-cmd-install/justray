@@ -14,11 +14,11 @@ x install justray
 
 ## Code insight
 
-Total: **14,900** lines of code across **114** files in the top 5 languages.
+Total: **14,956** lines of code across **114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,371 | 53 | 1,154 | 108 |
+| Go | 14,427 | 52 | 1,157 | 108 |
 | Nix | 231 | 6 | 17 | 1 |
 | Sh | 151 | 3 | 33 | 1 |
 | PowerShell | 147 | 4 | 24 | 1 |
@@ -41,18 +41,18 @@ Total: **14,900** lines of code across **114** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 358
+- **Releases**: 55 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 359
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 5 | 0 | 3 | 0 | 38 |
-| last60d | 2026-09-30 | 23 | 6 | 0 | 4 | 0 | 136 |
-| 90d | 2026-08-31 | 48 | 17 | 0 | 8 | 0 | 242 |
-| last180d | 2026-06-02 | 55 | 27 | 0 | 10 | 0 | 358 |
-| 360d | 2025-12-04 | 55 | 27 | 0 | 10 | 0 | 358 |
-| last720d | 2024-12-09 | 55 | 27 | 0 | 10 | 0 | 358 |
+| 30d | 2026-10-31 | 7 | 5 | 0 | 3 | 0 | 39 |
+| last60d | 2026-10-01 | 23 | 5 | 0 | 4 | 0 | 137 |
+| 90d | 2026-09-01 | 47 | 17 | 0 | 8 | 0 | 243 |
+| last180d | 2026-06-03 | 55 | 27 | 0 | 10 | 0 | 359 |
+| 360d | 2025-12-05 | 55 | 27 | 0 | 10 | 0 | 359 |
+| last720d | 2024-12-10 | 55 | 27 | 0 | 10 | 0 | 359 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:57:13Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:06:09Z._

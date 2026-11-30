@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 19180242,
       "digest": "sha256:aa2bd5e605402a1608ba2bb49592c638b8315142c374e4f80fb39f7976bad2ad",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T05:35:45Z",
       "updated_at": "2026-11-29T05:35:47Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 19721774,
       "digest": "sha256:e972d333fd1af77b85eae45201387370e66148eb73002b02fc90e1b99ccc8947",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T05:35:43Z",
       "updated_at": "2026-11-29T05:35:45Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-amd64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17380118,
       "digest": "sha256:d1bca5928921ace30ecaf7687ed3b5f0cfed20b2a1ac2ce3b6a8f0d795c3c5fd",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T05:35:45Z",
       "updated_at": "2026-11-29T05:35:46Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 17855254,
       "digest": "sha256:c460c6b562393c27e5b5e3ff52c5f473c94c6780035cda471f7e3a60fe6e6a3a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T05:35:43Z",
       "updated_at": "2026-11-29T05:35:45Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-arm64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 19174408,
       "digest": "sha256:ab382f974334d5ded4295b5394e69c78bb71d23c02710054c094e73688c396a8",
-      "download_count": 3,
+      "download_count": 13,
       "created_at": "2026-11-29T05:35:43Z",
       "updated_at": "2026-11-29T05:35:45Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-linux-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 17387511,
       "digest": "sha256:b26a421c40e9d057720c94df38f0900445a3d1dea0b08b4152f231145ae29d9d",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-11-29T05:35:41Z",
       "updated_at": "2026-11-29T05:35:43Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-linux-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 18850647,
       "digest": "sha256:62cec82f321e3a0031661fd3993d089c41ef99dbdf4630c19e48fd494dc18cc2",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-29T05:35:41Z",
       "updated_at": "2026-11-29T05:35:43Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-macos-amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 17502932,
       "digest": "sha256:6f4a04ca88a3d7faf0e4ba2c0dc50e29a16fc93a3e1e6d0c11e62992ab70ce6b",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-11-29T05:35:41Z",
       "updated_at": "2026-11-29T05:35:43Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-macos-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19210646,
       "digest": "sha256:245dd31e5043db6c26e2c5517bde16a16125f0b32e21dc867a31493301118825",
-      "download_count": 17,
+      "download_count": 37,
       "created_at": "2026-11-29T05:35:41Z",
       "updated_at": "2026-11-29T05:35:43Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-windows-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 17014504,
       "digest": "sha256:f8736ccf8f2b7353cd76b1b0d57956471e1755ccdda9199ac92413d84c3ce827",
-      "download_count": 6,
+      "download_count": 19,
       "created_at": "2026-11-29T05:35:43Z",
       "updated_at": "2026-11-29T05:35:45Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-windows-arm64.zip"

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 952,
       "digest": "sha256:e30c04a95d09b34b558b771fd9155b9576bdd698a53e342603c5d4630fc0f988",
-      "download_count": 3,
+      "download_count": 13,
       "created_at": "2026-12-01T16:57:04Z",
       "updated_at": "2026-12-01T16:57:05Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 19183766,
       "digest": "sha256:b5006e624a2ec0d9bf88c14d4735d14e39c9bdff776baf712c5c1d8f47bcb819",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T16:57:04Z",
       "updated_at": "2026-12-01T16:57:06Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 19177515,
       "digest": "sha256:421026bec4ce4fa663e9485b7147660a498924b5ebdef9502924d6e2376a9c13",
-      "download_count": 3,
+      "download_count": 17,
       "created_at": "2026-12-01T16:57:00Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-linux-amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 17505589,
       "digest": "sha256:da593860eb5fd609c0db7c69ba7ba7be10547d8a3ddd4a74cc50e2b9656706fa",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-01T16:57:00Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-macos-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19212963,
       "digest": "sha256:dd74cc67c2137963765d9116685d74b831118782aeb08d6def42ba3e03872c34",
-      "download_count": 12,
+      "download_count": 50,
       "created_at": "2026-12-01T16:57:02Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-windows-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 17019287,
       "digest": "sha256:43bd06141db3668fbb4301113e918ccfc8fb569df29999e43aa4d5bc2478e8df",
-      "download_count": 10,
+      "download_count": 23,
       "created_at": "2026-12-01T16:57:02Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-windows-arm64.zip"
@@ -435,5 +435,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/luynrs/justray/tarball/v1.9.5",
   "zipball_url": "https://api.github.com/repos/luynrs/justray/zipball/v1.9.5",
-  "body": "## Changelog\n### 🐛 Bug Fixes\n* [`b254e80`](https://github.com/luynrs/justray/commit/b254e80) fix(probe): fix cancellation, slot release, simplify related code\n### ♻️ Refactoring\n* [`f30308c`](https://github.com/luynrs/justray/commit/f30308c) refactor(probe): parallel probe mechanism\n* [`871623e`](https://github.com/luynrs/justray/commit/871623e) refactor: unify variable naming\n\n"
+  "body": "## Changelog\n### 🐛 Bug Fixes\n* [`b254e80`](https://github.com/luynrs/justray/commit/b254e80) fix(probe): fix cancellation, slot release, simplify related code\n### ♻️ Refactoring\n* [`f30308c`](https://github.com/luynrs/justray/commit/f30308c) refactor(probe): parallel probe mechanism\n* [`871623e`](https://github.com/luynrs/justray/commit/871623e) refactor: unify variable naming\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/luynrs/justray/releases/465093247/reactions",
+    "total_count": 2,
+    "+1": 2,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }

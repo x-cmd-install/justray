@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 952,
       "digest": "sha256:e30c04a95d09b34b558b771fd9155b9576bdd698a53e342603c5d4630fc0f988",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2026-12-01T16:57:04Z",
       "updated_at": "2026-12-01T16:57:05Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 19183766,
       "digest": "sha256:b5006e624a2ec0d9bf88c14d4735d14e39c9bdff776baf712c5c1d8f47bcb819",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-01T16:57:04Z",
       "updated_at": "2026-12-01T16:57:06Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 19734327,
       "digest": "sha256:1dcc1e24b74f68a27f492d2422b1d0d15ca54c16cd8c8a10913dcd4e9272764c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-01T16:57:03Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-amd64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17384316,
       "digest": "sha256:02e442d6d6f611fe20fdea064705d5df79df5063c88bc922c56e7002b59dd9fb",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-01T16:57:04Z",
       "updated_at": "2026-12-01T16:57:05Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 17858984,
       "digest": "sha256:75459cea2700e1329bb9a8d9b5de68b5ec48c0c99b6d44ff33f16876a131b0d3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-01T16:57:02Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-arm64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 19177515,
       "digest": "sha256:421026bec4ce4fa663e9485b7147660a498924b5ebdef9502924d6e2376a9c13",
-      "download_count": 29,
+      "download_count": 42,
       "created_at": "2026-12-01T16:57:00Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-linux-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 17390887,
       "digest": "sha256:b0375571e1af357680e0bc0784d87448c4d7d55acf1b116e3aafa73e5b5c84b2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-01T16:57:01Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-linux-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 18852902,
       "digest": "sha256:061a85cc2a712abb6f91c4ed3d45d3083b984638042a2448cbc918ccef670805",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-01T16:57:00Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-macos-amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 17505589,
       "digest": "sha256:da593860eb5fd609c0db7c69ba7ba7be10547d8a3ddd4a74cc50e2b9656706fa",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-01T16:57:00Z",
       "updated_at": "2026-12-01T16:57:02Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-macos-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19212963,
       "digest": "sha256:dd74cc67c2137963765d9116685d74b831118782aeb08d6def42ba3e03872c34",
-      "download_count": 60,
+      "download_count": 74,
       "created_at": "2026-12-01T16:57:02Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-windows-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 17019287,
       "digest": "sha256:43bd06141db3668fbb4301113e918ccfc8fb569df29999e43aa4d5bc2478e8df",
-      "download_count": 28,
+      "download_count": 35,
       "created_at": "2026-12-01T16:57:02Z",
       "updated_at": "2026-12-01T16:57:04Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.5/justray-1.9.5-windows-arm64.zip"

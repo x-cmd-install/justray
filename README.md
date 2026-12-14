@@ -37,7 +37,7 @@ Total: **15,183** lines of code across **114** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 89 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 3
+- **Stars**: 90 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **15,183** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 5 | 0 | 3 | 0 | 53 |
-| last60d | 2026-10-14 | 17 | 7 | 0 | 3 | 0 | 117 |
-| 90d | 2026-09-14 | 35 | 11 | 0 | 6 | 0 | 225 |
-| last180d | 2026-06-16 | 58 | 29 | 0 | 10 | 0 | 391 |
-| 360d | 2025-12-18 | 58 | 29 | 0 | 10 | 0 | 391 |
-| last720d | 2024-12-23 | 58 | 29 | 0 | 10 | 0 | 391 |
+| 30d | 2026-11-14 | 6 | 5 | 0 | 3 | 0 | 53 |
+| last60d | 2026-10-15 | 17 | 7 | 0 | 3 | 0 | 117 |
+| 90d | 2026-09-15 | 34 | 11 | 0 | 6 | 0 | 225 |
+| last180d | 2026-06-17 | 58 | 29 | 0 | 10 | 0 | 391 |
+| 360d | 2025-12-19 | 58 | 29 | 0 | 10 | 0 | 391 |
+| last720d | 2024-12-24 | 58 | 29 | 0 | 10 | 0 | 391 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:51:27Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:25:27Z._

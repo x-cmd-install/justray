@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 952,
       "digest": "sha256:85c7b98f328f0c5d3495b019b0f8263469d000e58a22080f549309e2a4f6311f",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-12T17:24:18Z",
       "updated_at": "2026-12-12T17:24:18Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 16736344,
       "digest": "sha256:fd63a78b37d18f2fe656b2c47ea64eefa10d6700df0910557a5f27fbdca83bf8",
-      "download_count": 27,
+      "download_count": 41,
       "created_at": "2026-12-12T17:24:15Z",
       "updated_at": "2026-12-12T17:24:16Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-linux-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15161135,
       "digest": "sha256:ad86f59ad819b18aad6746dad67e266c3527181ab86fd1afc65810710b9cc7fe",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-12T17:24:15Z",
       "updated_at": "2026-12-12T17:24:16Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-linux-arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15148008,
       "digest": "sha256:e8105fcd82073e1f6ac7ad343eb6185ff518c8178c2cb22404730d4c8024b289",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-12T17:24:15Z",
       "updated_at": "2026-12-12T17:24:16Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-macos-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 16721808,
       "digest": "sha256:a82165a2bc9b1874edca360047bc5b2cd6457ace39e2e4c1f20426022bef05a3",
-      "download_count": 33,
+      "download_count": 43,
       "created_at": "2026-12-12T17:24:16Z",
       "updated_at": "2026-12-12T17:24:17Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 14792923,
       "digest": "sha256:f7bd3236ee634078124fc9cccf0beba21b9bc060244140c1d1bb2a55b8ce4e57",
-      "download_count": 16,
+      "download_count": 21,
       "created_at": "2026-12-12T17:24:16Z",
       "updated_at": "2026-12-12T17:24:17Z",
       "browser_download_url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-arm64.zip"

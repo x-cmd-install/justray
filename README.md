@@ -32,27 +32,27 @@ Total: **15,183** lines of code across **114** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.7` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-15
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 90 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 3
+- **Stars**: 92 · **Forks**: 5 · **Open issues**: 10 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 391
+- **Releases**: 58 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 394
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 6 | 5 | 0 | 3 | 0 | 53 |
-| last60d | 2026-10-15 | 17 | 7 | 0 | 3 | 0 | 117 |
-| 90d | 2026-09-15 | 34 | 11 | 0 | 6 | 0 | 225 |
-| last180d | 2026-06-17 | 58 | 29 | 0 | 10 | 0 | 391 |
-| 360d | 2025-12-19 | 58 | 29 | 0 | 10 | 0 | 391 |
-| last720d | 2024-12-24 | 58 | 29 | 0 | 10 | 0 | 391 |
+| 30d | 2026-11-15 | 6 | 5 | 0 | 3 | 0 | 56 |
+| last60d | 2026-10-16 | 16 | 7 | 0 | 3 | 0 | 120 |
+| 90d | 2026-09-16 | 33 | 11 | 0 | 6 | 0 | 228 |
+| last180d | 2026-06-18 | 58 | 29 | 0 | 10 | 0 | 394 |
+| 360d | 2025-12-20 | 58 | 29 | 0 | 10 | 0 | 394 |
+| last720d | 2024-12-25 | 58 | 29 | 0 | 10 | 0 | 394 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:25:27Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:30:12Z._

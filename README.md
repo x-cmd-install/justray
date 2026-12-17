@@ -47,12 +47,12 @@ Total: **15,196** lines of code across **113** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 6 | 5 | 0 | 3 | 0 | 57 |
-| last60d | 2026-10-17 | 14 | 7 | 0 | 3 | 0 | 121 |
-| 90d | 2026-09-17 | 33 | 10 | 0 | 6 | 0 | 229 |
-| last180d | 2026-06-19 | 58 | 29 | 0 | 10 | 0 | 395 |
-| 360d | 2025-12-21 | 58 | 29 | 0 | 10 | 0 | 395 |
-| last720d | 2024-12-26 | 58 | 29 | 0 | 10 | 0 | 395 |
+| 30d | 2026-11-17 | 6 | 5 | 0 | 2 | 0 | 57 |
+| last60d | 2026-10-18 | 11 | 7 | 0 | 3 | 0 | 121 |
+| 90d | 2026-09-18 | 31 | 10 | 0 | 6 | 0 | 229 |
+| last180d | 2026-06-20 | 58 | 29 | 0 | 10 | 0 | 395 |
+| 360d | 2025-12-22 | 58 | 29 | 0 | 10 | 0 | 395 |
+| last720d | 2024-12-27 | 58 | 29 | 0 | 10 | 0 | 395 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:06:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:03:34Z._

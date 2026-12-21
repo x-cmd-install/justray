@@ -14,11 +14,11 @@ x install justray
 
 ## 代码洞察
 
-合计: **14,990** 行代码（覆盖前 5 种语言、共 **109** 个文件）。
+合计: **15,172** 行代码（覆盖前 5 种语言、共 **109** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 14,522 | 36 | 1,156 | 103 |
+| Go | 14,704 | 36 | 1,167 | 103 |
 | Nix | 237 | 6 | 17 | 1 |
 | Sh | 116 | 2 | 31 | 1 |
 | PowerShell | 115 | 1 | 23 | 1 |
@@ -31,44 +31,44 @@ x install justray
 
 ## 发布
 
-- **最新版本**: `v1.9.7` (2026-12-12)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v1.9.8` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 93 · **Fork**: 5 · **开放 issue**: 10 · **贡献者**: 3
+- **Star**: 93 · **Fork**: 6 · **开放 issue**: 10 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 30 · **开放 PR**: 0 · **已关闭 issue**: 10 · **开放 issue**: 0 · **提交数**: 400
+- **发布数**: 59 · **已合并 PR**: 31 · **开放 PR**: 0 · **已关闭 issue**: 10 · **开放 issue**: 0 · **提交数**: 403
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 5 | 5 | 0 | 2 | 0 | 52 |
-| last60d | 2026-10-21 | 11 | 8 | 0 | 3 | 0 | 101 |
-| 90d | 2026-09-21 | 30 | 11 | 0 | 6 | 0 | 207 |
-| last180d | 2026-06-23 | 58 | 30 | 0 | 10 | 0 | 400 |
-| 360d | 2025-12-25 | 58 | 30 | 0 | 10 | 0 | 400 |
-| last720d | 2024-12-30 | 58 | 30 | 0 | 10 | 0 | 400 |
+| 30d | 2026-11-21 | 6 | 5 | 0 | 2 | 0 | 55 |
+| last60d | 2026-10-22 | 12 | 9 | 0 | 3 | 0 | 104 |
+| 90d | 2026-09-22 | 31 | 12 | 0 | 5 | 0 | 210 |
+| last180d | 2026-06-24 | 59 | 31 | 0 | 10 | 0 | 403 |
+| 360d | 2025-12-26 | 59 | 31 | 0 | 10 | 0 | 403 |
+| last720d | 2024-12-31 | 59 | 31 | 0 | 10 | 0 | 403 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/luynrs/justray/releases/download/v1.9.7/checksums.txt) | 952 B | `other` |
-| [justray-1.9.7-amd64.deb](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-amd64.deb) | 16.0 MiB | `other` |
-| [justray-1.9.7-amd64.rpm](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-amd64.rpm) | 16.4 MiB | `other` |
-| [justray-1.9.7-arm64.deb](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-arm64.deb) | 14.5 MiB | `other` |
-| [justray-1.9.7-arm64.rpm](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-arm64.rpm) | 14.9 MiB | `other` |
-| [justray-1.9.7-linux-amd64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-linux-amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
-| [justray-1.9.7-linux-arm64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-linux-arm64.tar.gz) | 14.5 MiB | `native/linux/arm64` |
-| [justray-1.9.7-macos-amd64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-macos-amd64.tar.gz) | 15.6 MiB | `native/darwin/x64` |
-| [justray-1.9.7-macos-arm64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-macos-arm64.tar.gz) | 14.4 MiB | `native/darwin/arm64` |
-| [justray-1.9.7-windows-amd64.zip](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-amd64.zip) | 15.9 MiB | `native/win/x64` |
-| [justray-1.9.7-windows-arm64.zip](https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-arm64.zip) | 14.1 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/luynrs/justray/releases/download/v1.9.8/checksums.txt) | 952 B | `other` |
+| [justray-1.9.8-amd64.deb](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-amd64.deb) | 16.0 MiB | `other` |
+| [justray-1.9.8-amd64.rpm](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-amd64.rpm) | 16.4 MiB | `other` |
+| [justray-1.9.8-arm64.deb](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-arm64.deb) | 14.5 MiB | `other` |
+| [justray-1.9.8-arm64.rpm](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-arm64.rpm) | 14.9 MiB | `other` |
+| [justray-1.9.8-linux-amd64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-linux-amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
+| [justray-1.9.8-linux-arm64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-linux-arm64.tar.gz) | 14.5 MiB | `native/linux/arm64` |
+| [justray-1.9.8-macos-amd64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-macos-amd64.tar.gz) | 15.6 MiB | `native/darwin/x64` |
+| [justray-1.9.8-macos-arm64.tar.gz](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-macos-arm64.tar.gz) | 14.5 MiB | `native/darwin/arm64` |
+| [justray-1.9.8-windows-amd64.zip](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-windows-amd64.zip) | 16.0 MiB | `native/win/x64` |
+| [justray-1.9.8-windows-arm64.zip](https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-windows-arm64.zip) | 14.1 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ justray 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:56:31Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:35:37Z._

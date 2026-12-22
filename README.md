@@ -14,11 +14,11 @@ x install justray
 
 ## Code insight
 
-Total: **15,172** lines of code across **109** files in the top 5 languages.
+Total: **15,188** lines of code across **109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,704 | 36 | 1,167 | 103 |
+| Go | 14,720 | 36 | 1,169 | 103 |
 | Nix | 237 | 6 | 17 | 1 |
 | Sh | 116 | 2 | 31 | 1 |
 | PowerShell | 115 | 1 | 23 | 1 |
@@ -37,22 +37,22 @@ Total: **15,172** lines of code across **109** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 93 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 4
+- **Stars**: 95 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 403
+- **Releases**: 59 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 404
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 6 | 5 | 0 | 2 | 0 | 55 |
-| last60d | 2026-10-22 | 12 | 9 | 0 | 3 | 0 | 104 |
-| 90d | 2026-09-22 | 31 | 12 | 0 | 5 | 0 | 210 |
-| last180d | 2026-06-24 | 59 | 31 | 0 | 10 | 0 | 403 |
-| 360d | 2025-12-26 | 59 | 31 | 0 | 10 | 0 | 403 |
-| last720d | 2024-12-31 | 59 | 31 | 0 | 10 | 0 | 403 |
+| 30d | 2026-11-22 | 5 | 5 | 0 | 2 | 0 | 56 |
+| last60d | 2026-10-23 | 12 | 9 | 0 | 3 | 0 | 105 |
+| 90d | 2026-09-23 | 30 | 12 | 0 | 5 | 0 | 211 |
+| last180d | 2026-06-25 | 59 | 31 | 0 | 10 | 0 | 404 |
+| 360d | 2025-12-27 | 59 | 31 | 0 | 10 | 0 | 404 |
+| last720d | 2025-01-01 | 59 | 31 | 0 | 10 | 0 | 404 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:37Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:08Z._

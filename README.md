@@ -14,11 +14,11 @@ x install justray
 
 ## Code insight
 
-Total: **15,396** lines of code across **110** files in the top 5 languages.
+Total: **15,339** lines of code across **115** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,932 | 42 | 1,207 | 104 |
+| Go | 14,875 | 45 | 1,240 | 109 |
 | Nix | 235 | 6 | 17 | 1 |
 | Sh | 115 | 2 | 31 | 1 |
 | PowerShell | 114 | 1 | 23 | 1 |
@@ -32,27 +32,27 @@ Total: **15,396** lines of code across **110** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.8` (2026-12-21)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2027-01-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 100 · **Forks**: 7 · **Open issues**: 10 · **Contributors**: 4
+- **Stars**: 102 · **Forks**: 7 · **Open issues**: 10 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 32 · **Open PRs**: 1 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 421
+- **Releases**: 59 · **Merged PRs**: 32 · **Open PRs**: 1 · **Closed issues**: 10 · **Open issues**: 0 · **Commits**: 422
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 5 | 1 | 0 | 0 | 55 |
-| last60d | 2026-11-02 | 9 | 10 | 1 | 3 | 0 | 102 |
-| 90d | 2026-10-03 | 24 | 10 | 1 | 4 | 0 | 207 |
-| last180d | 2026-07-05 | 59 | 32 | 1 | 10 | 0 | 421 |
-| 360d | 2026-01-06 | 59 | 32 | 1 | 10 | 0 | 421 |
-| last720d | 2025-01-11 | 59 | 32 | 1 | 10 | 0 | 421 |
+| 30d | 2026-12-03 | 3 | 5 | 1 | 0 | 0 | 56 |
+| last60d | 2026-11-03 | 8 | 10 | 1 | 3 | 0 | 103 |
+| 90d | 2026-10-04 | 23 | 10 | 1 | 4 | 0 | 208 |
+| last180d | 2026-07-06 | 59 | 32 | 1 | 10 | 0 | 422 |
+| 360d | 2026-01-07 | 59 | 32 | 1 | 10 | 0 | 422 |
+| last720d | 2025-01-12 | 59 | 32 | 1 | 10 | 0 | 422 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for justray lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:54Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:17:06Z._
